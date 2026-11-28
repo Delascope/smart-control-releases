@@ -1,8 +1,8 @@
 {
-  "app_version": "1.17.1",
-  "app_code": 30,
-  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.1/SmartControl-1.17.1-release.apk",
-  "app_sha256": "5cc0891016d602f7034348fd53c49f8e5fbaba60be02365179fa4cca1751560a",
-  "app_size": 2243728,
-  "app_notes": "Zeitpläne: Die aktiven Tage der Dosierpumpen werden richtig angezeigt (gleiche Zeiten an mehreren Tagen zeigten den ersten Tag mehrfach)\nDashboard: Name und Reiter bleiben beim Scrollen oben stehen; kleinerer Stift; Verbindungsanzeige auf einer Höhe mit dem App-Namen\n„Kachel hinzufügen“ erscheint erst im Bearbeiten-Modus\nOhne Pumpensteuerung am Standort: keine Firmware-Angaben mehr in Einstellungen und Neuigkeiten\nNeuigkeiten: Reiter „App“ und „Pumpensteuerung“; „Pumpen gleichzeitig“ nur noch unter „Steuerung & Verbindung“"
+  "app_version": "1.17.2",
+  "app_code": 31,
+  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.2/SmartControl-1.17.2-release.apk",
+  "app_sha256": "c415844807e7ddc5775f326966a0da68129e45e4cb728f5d44c47fb143d08ff0",
+  "app_size": 2243732,
+  "app_notes": "Lange Namen in schmalen Kacheln werden etwas kleiner geschrieben, statt mitten im Wort umzubrechen"
 }
