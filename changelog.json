@@ -2,6 +2,17 @@
   "firmware": [],
   "app": [
     {
+      "version": "1.17.1",
+      "title": "Korrekturen",
+      "items": [
+        "Zeitpläne: Die aktiven Tage der Dosierpumpen werden richtig angezeigt (gleiche Zeiten an mehreren Tagen zeigten den ersten Tag mehrfach)",
+        "Dashboard: Name und Reiter bleiben beim Scrollen oben stehen; kleinerer Stift; Verbindungsanzeige auf einer Höhe mit dem App-Namen",
+        "„Kachel hinzufügen“ erscheint erst im Bearbeiten-Modus",
+        "Ohne Pumpensteuerung am Standort: keine Firmware-Angaben mehr in Einstellungen und Neuigkeiten",
+        "Neuigkeiten: Reiter „App“ und „Pumpensteuerung“; „Pumpen gleichzeitig“ nur noch unter „Steuerung & Verbindung“"
+      ]
+    },
+    {
       "version": "1.17.0",
       "title": "Standorte",
       "items": [
