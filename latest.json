@@ -1,8 +1,8 @@
 {
-  "app_version": "1.17.0",
-  "app_code": 29,
-  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.0/SmartControl-1.17.0-release.apk",
-  "app_sha256": "4cb2164d7bad51bbe5dc9513e46b85e5f1c2e4ab86651b2cbb249f5755420b39",
-  "app_size": 2243736,
-  "app_notes": "Mehrere Standorte (z. B. Eltern, Bruder), jeder mit eigenem ioBroker, eigenen Dashboards und eigenen Namen aus ioBroker\nEinstellungen › Standort › Standorte: anlegen, umbenennen, löschen, wechseln\nIm Dashboard steht der Standort unter der Verbindungsanzeige; mit „Auswahl im Dashboard“ lässt er sich dort per Auswahl wechseln\nPumpensteuerung je Standort an- oder abschaltbar – ohne sie verschwinden der Reiter „Pumpen“ und die Pumpen-Einstellungen\nZugang von außen je Standort wählbar: keiner, Mosquitto mit Zertifikat oder direkt zum ioBroker (Adresse, Port, optional TLS)\nNamen und Einheiten werden nach dem Wechsel automatisch neu gelesen, sobald der Standort im Heimnetz verbunden ist\nBisherige Einstellungen und Dashboards gehören zum ersten Standort"
+  "app_version": "1.17.1",
+  "app_code": 30,
+  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.1/SmartControl-1.17.1-release.apk",
+  "app_sha256": "5cc0891016d602f7034348fd53c49f8e5fbaba60be02365179fa4cca1751560a",
+  "app_size": 2243728,
+  "app_notes": "Zeitpläne: Die aktiven Tage der Dosierpumpen werden richtig angezeigt (gleiche Zeiten an mehreren Tagen zeigten den ersten Tag mehrfach)\nDashboard: Name und Reiter bleiben beim Scrollen oben stehen; kleinerer Stift; Verbindungsanzeige auf einer Höhe mit dem App-Namen\n„Kachel hinzufügen“ erscheint erst im Bearbeiten-Modus\nOhne Pumpensteuerung am Standort: keine Firmware-Angaben mehr in Einstellungen und Neuigkeiten\nNeuigkeiten: Reiter „App“ und „Pumpensteuerung“; „Pumpen gleichzeitig“ nur noch unter „Steuerung & Verbindung“"
 }
