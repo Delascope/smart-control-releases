@@ -2,6 +2,13 @@
   "firmware": [],
   "app": [
     {
+      "version": "1.17.2",
+      "title": "Kachelnamen",
+      "items": [
+        "Lange Namen in schmalen Kacheln werden etwas kleiner geschrieben, statt mitten im Wort umzubrechen"
+      ]
+    },
+    {
       "version": "1.17.1",
       "title": "Korrekturen",
       "items": [
