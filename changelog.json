@@ -2,6 +2,15 @@
   "firmware": [],
   "app": [
     {
+      "version": "1.18.0",
+      "title": "Kacheln verschieben per Finger",
+      "items": [
+        "Im Bearbeiten-Modus eine Kachel gedrückt halten – sie hebt sich an und lässt sich mit dem Finger an eine andere Stelle ziehen, auch in einen anderen Abschnitt",
+        "Die übrigen Kacheln rücken dabei sofort zur Seite, am oberen und unteren Rand scrollt die Ansicht mit",
+        "Leere Abschnitte zeigen eine Ablagefläche; „Früher/Später“ im Kachel-Menü entfällt"
+      ]
+    },
+    {
       "version": "1.17.3",
       "title": "Kachel-Assistent",
       "items": [
