@@ -1,8 +1,8 @@
 {
-  "app_version": "1.17.2",
-  "app_code": 31,
-  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.2/SmartControl-1.17.2-release.apk",
-  "app_sha256": "c415844807e7ddc5775f326966a0da68129e45e4cb728f5d44c47fb143d08ff0",
+  "app_version": "1.17.3",
+  "app_code": 32,
+  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.3/SmartControl-1.17.3-release.apk",
+  "app_sha256": "a9421bf62ec8a2059c5852b6d8ffb5dbd964cf846dd4ac7052a98eab9d0e1958",
   "app_size": 2243732,
-  "app_notes": "Lange Namen in schmalen Kacheln werden etwas kleiner geschrieben, statt mitten im Wort umzubrechen"
+  "app_notes": "„Kachel hinzufügen“ bietet nur noch Datenpunkte an, die ioBroker selbst kennt – so landet unterwegs kein abweichendes Mosquitto-Topic in einer Kachel, das im Heimnetz keinen Wert hat"
 }
