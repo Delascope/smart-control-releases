@@ -1,8 +1,8 @@
 {
-  "app_version": "1.17.3",
-  "app_code": 32,
-  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.17.3/SmartControl-1.17.3-release.apk",
-  "app_sha256": "a9421bf62ec8a2059c5852b6d8ffb5dbd964cf846dd4ac7052a98eab9d0e1958",
+  "app_version": "1.18.0",
+  "app_code": 33,
+  "app_url": "https://github.com/Delascope/smart-control-releases/releases/download/app-1.18.0/SmartControl-1.18.0-release.apk",
+  "app_sha256": "faeac68ff1b76d689100e256b1820e226cc3757201a71f48d892008a154efb43",
   "app_size": 2243732,
-  "app_notes": "„Kachel hinzufügen“ bietet nur noch Datenpunkte an, die ioBroker selbst kennt – so landet unterwegs kein abweichendes Mosquitto-Topic in einer Kachel, das im Heimnetz keinen Wert hat"
+  "app_notes": "Im Bearbeiten-Modus eine Kachel gedrückt halten – sie hebt sich an und lässt sich mit dem Finger an eine andere Stelle ziehen, auch in einen anderen Abschnitt\nDie übrigen Kacheln rücken dabei sofort zur Seite, am oberen und unteren Rand scrollt die Ansicht mit\nLeere Abschnitte zeigen eine Ablagefläche; „Früher/Später“ im Kachel-Menü entfällt"
 }
