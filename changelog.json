@@ -2,6 +2,13 @@
   "firmware": [],
   "app": [
     {
+      "version": "1.17.3",
+      "title": "Kachel-Assistent",
+      "items": [
+        "„Kachel hinzufügen“ bietet nur noch Datenpunkte an, die ioBroker selbst kennt – so landet unterwegs kein abweichendes Mosquitto-Topic in einer Kachel, das im Heimnetz keinen Wert hat"
+      ]
+    },
+    {
       "version": "1.17.2",
       "title": "Kachelnamen",
       "items": [
